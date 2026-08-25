@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6a71da9e3d2e5f74bf9ce4af"
+  },
+  "naran": "Salvador",
+  "sexu": "Mane",
+  "idade": 22
+},
+{
+  "_id": {
+    "$oid": "6a71dd053d2e5f74bf9ce4b4"
+  },
+  "naran": "Maria",
+  "sexu": "Feto",
+  "idade": 21
+},
+{
+  "_id": {
+    "$oid": "6a727879792d247be57e677a"
+  },
+  "naran": "Jefrio",
+  "sexu": "Mane",
+  "idade": 23
+}]
